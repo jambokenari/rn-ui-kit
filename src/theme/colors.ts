@@ -1,0 +1,38 @@
+export const colors = {
+  primary: '#007AFF',
+  primaryDark: '#0056B3',
+  primaryLight: '#4DA3FF',
+  secondary: '#5856D6',
+  secondaryDark: '#3A3A8C',
+  secondaryLight: '#7B79E0',
+  success: '#34C759',
+  warning: '#FF9500',
+  danger: '#FF3B30',
+  dangerDark: '#C62828',
+  info: '#5AC8FA',
+  white: '#FFFFFF',
+  black: '#000000',
+  gray: {
+    50: '#F9FAFB',
+    100: '#F3F4F6',
+    200: '#E5E7EB',
+    300: '#D1D5DB',
+    400: '#9CA3AF',
+    500: '#6B7280',
+    600: '#4B5563',
+    700: '#374151',
+    800: '#1F2937',
+    900: '#111827',
+  },
+  background: '#FFFFFF',
+  surface: '#F9FAFB',
+  border: '#E5E7EB',
+  text: {
+    primary: '#111827',
+    secondary: '#6B7280',
+    disabled: '#9CA3AF',
+    inverse: '#FFFFFF',
+  },
+} as const;
+
+export type ColorTheme = typeof colors;
